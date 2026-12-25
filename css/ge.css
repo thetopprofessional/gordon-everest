@@ -78,10 +78,10 @@ body.ge-page{
 
 /* ---------- hero -------------------------------------------------------- */
 .ge-hero{position:relative;background:var(--ge-dark);color:var(--ge-paper);overflow:hidden;}
-.ge-hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.42;}
+.ge-hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.72;}
 .ge-hero-scrim{
   position:absolute;inset:0;
-  background:linear-gradient(100deg,rgba(19,23,26,.97) 0%,rgba(19,23,26,.93) 42%,rgba(19,23,26,.72) 70%,rgba(19,23,26,.58) 100%);
+  background:linear-gradient(100deg,rgba(19,23,26,.97) 0%,rgba(19,23,26,.94) 44%,rgba(19,23,26,.62) 68%,rgba(19,23,26,.30) 100%);
 }
 .ge-hero .ge-wrap{position:relative;padding-top:84px;padding-bottom:84px;}
 .ge-hero-inner{max-width:680px;}
